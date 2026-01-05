@@ -1,0 +1,371 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #b06262 !important;
+    z-index: 1000;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: #fff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+body {
+    padding-top: 50px;
+}
+
+
+
+
+
+/* Home Section */
+.home {
+    height: 100vh;
+    background: url('imgback.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark overlay for stylish effect */
+.overlay {
+    position: absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.55);
+}
+
+/* Text Center */
+.home-content {
+    position: relative;
+    text-align: center;
+    color: #ff1010;
+    animation: fadeIn 1.5s ease;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.home-content p {
+    font-size: 20px;
+    margin: 10px 0 25px;
+    color: #f8f8f8;
+}
+
+/* Button */
+.btn {
+    padding: 12px 28px;
+    background: #ff9800;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3f3d3d;
+    color: #000;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+/* About Section */
+.about {
+    padding: 60px 0;
+    background: #f7f7f7;
+}
+
+.about-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.about-img img {
+    width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.4s;
+}
+
+.about-img img:hover {
+    transform: scale(1.03);
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+/* Button */
+.about-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: #ff9800;
+    padding: 10px 25px;
+    border-radius: 6px;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.about-btn:hover {
+    background: #111;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 85%;
+    }
+}
+/* Cars Section */
+.cars {
+    padding: 70px 0;
+    background: #e24848;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    font-size: 18px;
+    margin-bottom: 35px;
+    color: #555;
+}
+
+.cars-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+}
+
+/* Card */
+.car-card {
+    width: 260px;
+    background: #f8f8f8;
+    border-radius: 14px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    transition: 0.4s ease;
+    animation: fadeUp 1.2s ease forwards;
+    opacity: 0;
+}
+
+/* Animation Delay each card */
+.car-card:nth-child(1){ animation-delay:.2s; }
+.car-card:nth-child(2){ animation-delay:.4s; }
+.car-card:nth-child(3){ animation-delay:.6s; }
+.car-card:nth-child(4){ animation-delay:.8s; }
+.car-card:nth-child(5){ animation-delay:1s; }
+
+/* Image */
+.car-card img {
+    width: 100%;
+    height: 170px;        /* FIXED HEIGHT */
+    object-fit: cover;   /* IMAGE CROP AAGUM – STRETCH AAGADHU */
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: 0.4s;
+}
+
+
+/* Hover Animation */
+.car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.2);
+}
+.car-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Button */
+.car-btn {
+    background:#ff9800;
+    color:#111;
+    border:none;
+    padding: 10px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition: .3s;
+}
+.car-btn:hover {
+    background:#111;
+    color:#fff;
+}
+
+/* Fade Up Effect */
+@keyframes fadeUp {
+    from { opacity:0; transform: translateY(40px); }
+    to   { opacity:1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .car-card { width:85%; }
+}
+/* Contact Section */
+.contact {
+    padding: 70px 0;
+    text-align: center;
+    background: url('images/contact-bg.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+/* Dark overlay */
+.contact::before {
+    content:'';
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.contact h2 {
+    position: relative;
+    font-size: 35px;
+    color:#fff;
+    font-weight: 700;
+}
+
+.contact-sub {
+    position: relative;
+    color:#ddd;
+    margin-bottom:35px;
+}
+
+/* Content box */
+.contact-container {
+    position: relative;
+    width:85%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* Form */
+.contact-form {
+    width: 600px;
+    background:#ffffffd9;
+    padding: 25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    animation:fadeUp .8s ease;
+}
+.contact-form input, 
+.contact-form textarea {
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:none;
+    outline:none;
+    background:#eeeeee;
+    border-radius:6px;
+}
+
+.contact-form textarea {
+    height:100px;
+    resize:none;
+}
+
+/* Button */
+.contact-btn {
+    width:100%;
+    background:#ff9800;
+    padding:12px;
+    font-weight:700;
+    border:none;
+    border-radius:6px;
+    color:#111;
+    cursor:pointer;
+    transition:.3s;
+}
+.contact-btn:hover {
+    background:#fff;
+    color:#111;
+}
+
+/* Right side contact info */
+.contact-info {
+    width:600px;
+    background:#ffffffd9;
+    padding:25px;
+    border-radius:12px;
+    text-align:left;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    animation:fadeUp 1.2s ease;
+}
+.contact-info h3 {
+    margin:12px 0 5px;
+    color:#111;
+    font-weight:700;
+}
+.contact-info p {
+    color:#444;
+    margin-bottom:10px;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .contact-container {justify-content:center;}
+    .contact-form,.contact-info {width:90%;}
+}
